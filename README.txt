@@ -6,6 +6,8 @@
 - delete.rb   本の検索・選択削除
 - common.rb   CGI・セッション・HTML共通処理
 - database.rb SQLiteデータベースの作成・接続
+- export.db   本のリストをCSVファイルで出力
+- import.db　　本のリストをCSVで読み込み
 - db/books.db データベースファイル（初回実行時に作成）
 
 
